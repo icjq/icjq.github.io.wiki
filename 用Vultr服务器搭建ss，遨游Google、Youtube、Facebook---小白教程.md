@@ -2,7 +2,7 @@ Vultr 是美国近几年冒起的一家服务器厂商，您只要付出低至 2
 
 教程可能有点长，但是其实很简单，只要按照步骤一步一步来就行了，基本不用费脑子。
 
-Vultr 网址：[https://www.vultr.com/](https://www.vultr.com/?ref=7393371)
+**Vultr 网址：**[https://www.vultr.com/](https://www.vultr.com/?ref=7393371)
 
 买服务器的流程很简单，就不介绍了，如果这一步都有困难的，不建议继续下面的步骤了。
 
@@ -85,3 +85,8 @@ Vultr 网址：[https://www.vultr.com/](https://www.vultr.com/?ref=7393371)
 至此，所有步骤已经完成，包括购买服务器、服务器设置、客户端设置。Shadowsocks 的代理模式有两种，分别是 PAC 模式和全局模式，通常情况选择 PAC 模式就可以了。
 
 ![](https://steemitimages.com/640x0/https://cdn.steemitimages.com/DQmTMekqEbi1Zpw3oi4hQFSB4R2sn4tJfJfg5GRc8iEmSji/image.png)
+
+## 七、后续
+ip 被封了怎么办？
+用 Vultr 服务器最大的一个好处是，按小时收费。这就意味着，可以随时把服务器销掉，重新购买，这样就能获得一个新的 ip。
+
