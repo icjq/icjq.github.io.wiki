@@ -86,7 +86,7 @@ Vultr 是美国近几年冒起的一家服务器厂商，您只要付出低至 2
 
 ![](https://steemitimages.com/640x0/https://cdn.steemitimages.com/DQmTMekqEbi1Zpw3oi4hQFSB4R2sn4tJfJfg5GRc8iEmSji/image.png)
 
-## 七、后续
+## 八、后续
 ip 被封了怎么办？
 
 用 Vultr 服务器最大的一个好处是，按小时收费。这就意味着，可以随时把服务器销掉（不是关闭，是 Destroy），重新购买，这样就能获得一个新的 ip。
