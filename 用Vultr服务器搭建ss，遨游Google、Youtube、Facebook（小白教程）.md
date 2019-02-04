@@ -96,3 +96,11 @@ ip 被封了怎么办？
 ![](https://raw.githubusercontent.com/icjq/icjq.github.io/master/pic/20190131005227.png)
 
 ![](https://raw.githubusercontent.com/icjq/icjq.github.io/master/pic/20190131005338.png)
+
+## 九、修改 SSH 端口（非必要）
+
+为了增加一点服务器的安全性，可以修改一下 SSH 端口。实际上 Vultr 缺省的密码强度已经很好了，非强迫症患者就没必要修改了。
+
+firewall 添加想要修改的 ssh 端口：
+`firewall-cmd --zone=public --add-port=20000/tcp --permanent`
+`firewall-cmd --reload`
