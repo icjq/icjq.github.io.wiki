@@ -106,3 +106,7 @@ firewall 添加想要修改的 ssh 端口：
 `firewall-cmd --zone=public --add-port=20000/tcp --permanent`
 
 `firewall-cmd --reload`
+
+## 九、BBR 加速（非必要）
+
+`wget --no-check-certificate https://github.com/teddysun/across/raw/master/bbr.sh && chmod +x bbr.sh && ./bbr.sh`
